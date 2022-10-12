@@ -1,0 +1,13 @@
+C:\Users\serda\source\repos\Libraryy\Libraryy\bin\Debug\Libraryy.exe.config
+C:\Users\serda\source\repos\Libraryy\Libraryy\bin\Debug\Libraryy.exe
+C:\Users\serda\source\repos\Libraryy\Libraryy\bin\Debug\Libraryy.pdb
+C:\Users\serda\source\repos\Libraryy\Libraryy\obj\Debug\Libraryy.csproj.AssemblyReference.cache
+C:\Users\serda\source\repos\Libraryy\Libraryy\obj\Debug\Libraryy.csproj.SuggestedBindingRedirects.cache
+C:\Users\serda\source\repos\Libraryy\Libraryy\obj\Debug\Libraryy.Properties.Resources.resources
+C:\Users\serda\source\repos\Libraryy\Libraryy\obj\Debug\Libraryy.csproj.GenerateResource.cache
+C:\Users\serda\source\repos\Libraryy\Libraryy\obj\Debug\Libraryy.csproj.CoreCompileInputs.cache
+C:\Users\serda\source\repos\Libraryy\Libraryy\obj\Debug\Libraryy.exe
+C:\Users\serda\source\repos\Libraryy\Libraryy\obj\Debug\Libraryy.pdb
+C:\Users\serda\source\repos\Libraryy\Libraryy\obj\Debug\Libraryy.Forms.IssueBook.resources
+C:\Users\serda\source\repos\Libraryy\Libraryy\obj\Debug\Libraryy.MainPage.resources
+C:\Users\serda\source\repos\Libraryy\Libraryy\obj\Debug\Libraryy.Forms.AllBooks.resources
