@@ -36,5 +36,12 @@ namespace Libraryy
             this.Hide();
             allBooks.Show();
         }
+
+        private void button5_Click(object sender, EventArgs e)
+        {
+            EditBook editBook = new EditBook();
+            this.Hide();
+            editBook.Show();
+        }
     }
 }

@@ -20,7 +20,7 @@ namespace Libraryy.Forms
 
         SqlConnection conn = new SqlConnection("Data Source=Serdar;Initial Catalog=LibraryApp;Integrated Security=True");
         DataSet daset = new DataSet();
-        private void GetAllBooks()
+        public void GetAllBooks()
         {
             conn.Open();
             SqlDataAdapter datap = new SqlDataAdapter(" select * from BookDAL", conn);
